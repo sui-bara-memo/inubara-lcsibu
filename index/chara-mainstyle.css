@@ -145,6 +145,18 @@ a[href="chara/03rose.html"] {
 text-decoration: none;
 color: #000000;
 }
+  .card03 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card03 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card03{
+padding: 8px;
+}
 
 /*デスティニー*/
 
@@ -167,6 +179,18 @@ border-radius: 10px;
 a[href="chara/04destiny.html"] {
 text-decoration: none;
 color: #000000;
+}
+  .card04 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card04 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card04{
+padding: 8px;
 }
 
 /*ラマルコス*/
@@ -191,6 +215,18 @@ a[href="chara/05Lamarcus.html"] {
 text-decoration: none;
 color: #000000;
 }
+  .card05 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card05 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card05{
+padding: 8px;
+}
 
 /*ユージーン*/
 
@@ -213,6 +249,18 @@ border-radius: 10px;
 a[href="chara/06Eugene.html"] {
 text-decoration: none;
 color: #000000;
+}
+  .card06 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card06 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card06{
+padding: 8px;
 }
 
 /*カミーユ*/
@@ -237,6 +285,18 @@ a[href="chara/07Camille.html"] {
 text-decoration: none;
 color: #000000;
 }
+  .card07 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card07 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card07{
+padding: 8px;
+}
 
 /*モルティ*/
 
@@ -260,6 +320,18 @@ a[href="chara/08Morty.html"] {
 text-decoration: none;
 color: #000000;
 }
+  .card08 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card08 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card08{
+padding: 8px;
+}
 
 /*シャルロット*/
 
@@ -282,6 +354,18 @@ border-radius: 10px;
 a[href="chara/09Charlotte.html"] {
 text-decoration: none;
 color: #000000;
+}
+  .card09 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card09 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card09{
+padding: 8px;
 }
 
 /*センゾンセン*/
