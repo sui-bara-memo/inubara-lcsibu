@@ -390,6 +390,18 @@ a[href="chara/10Saengseonsaeng.html"] {
 text-decoration: none;
 color: #000000;
 }
+  .card10 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card10 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card10{
+padding: 8px;
+}
 
 /*ビクター*/
 
@@ -412,6 +424,18 @@ border-radius: 10px;
 a[href="chara/11Viktor.html"] {
 text-decoration: none;
 color: #000000;
+}
+    .card11 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card11 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card11{
+padding: 8px;
 }
 
 /*アシュリー*/
@@ -436,6 +460,18 @@ a[href="chara/12Ashely.html"] {
 text-decoration: none;
 color: #000000;
 }
+    .card12 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card12 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card12{
+padding: 8px;
+}
 
 /*アーチャー*/
 
@@ -459,6 +495,18 @@ a[href="chara/13Archer.html"] {
 text-decoration: none;
 color: #000000;
 }
+    .card13 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card13 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card13{
+padding: 8px;
+}
 
 /*アンジェリーナ*/
 
@@ -481,4 +529,16 @@ border-radius: 10px;
 a[href="chara/14Angelina.html"] {
 text-decoration: none;
 color: #000000;
+}
+    .card14 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card14 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card14{
+padding: 8px;
 }
