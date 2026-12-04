@@ -74,6 +74,18 @@ a[href="chara/01mabel.html"] {
 text-decoration: none;
 color: #000000;
 }
+.card01 h2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card01 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card01{
+padding: 8px;
+}
 
 /*ポデ*/
 
