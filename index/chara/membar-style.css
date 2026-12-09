@@ -43,6 +43,7 @@ main {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    box-sizing: border-box;
 
 }
 
@@ -53,13 +54,19 @@ main {
 
     .main-image {
         position: static;
+        width: 100%;
+        height: 200px;
+        box-sizing: border-box;
     }
+
     .main-image img {
-    width: 100vh;
-    height: 300px;
-    object-fit: cover;
-    object-position: 50% 20%;
-}
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 20%;
+        display: block;
+    }
+
     main {
         margin-left: 0;
         padding: 10px;
