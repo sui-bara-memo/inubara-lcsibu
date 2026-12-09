@@ -545,3 +545,39 @@ color: #000000;
 .card14{
 padding: 8px;}
 }
+
+/*ルビー*/
+
+.card15 {
+display: block;
+background-color: #f8cdd5; /*薄めたイメカラ*/
+color: #000000;
+border: 2px solid #ffd400;
+border-radius: 10px;
+padding: 15px;
+text-decoration: none;
+transition: transform 0.2s;
+}
+.card15 img {
+width: 100%;
+height: auto;
+border: 2px solid #ffd400;
+border-radius: 10px;
+}
+a[href="chara/15ruby.html"] {
+text-decoration: none;
+color: #000000;
+}
+    .card15 h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card15 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media(max-width:600px){
+.card15{
+padding: 8px;}
+}
+
